@@ -1,15 +1,15 @@
 {
   "signal": "SELL",
-  "confidence": 0.75,
-  "votes": 3,
-  "reason": "RSI=32.0 MACD bearish",
+  "confidence": 0.7,
+  "votes": 2,
+  "reason": "MA5 cross down, ADX=23.9",
   "organism_id": "organism_016",
   "lot": 0.0182,
   "sl_points": 180,
   "tp_ratio": 2.5,
-  "timestamp": "2026-12-07T04:44:43.207393",
+  "timestamp": "2026-12-07T12:36:00.644797",
   "symbol": "XAUUSD",
-  "session": "Asia",
-  "generated_at": "2026-12-07T04:44:43.207454",
+  "session": "London",
+  "generated_at": "2026-12-07T12:36:00.644842",
   "valid_seconds": 65
 }
