@@ -1,6 +1,15 @@
 {
-  "signal": "NONE",
-  "reason": "Not enough data",
-  "generated_at": "2026-12-10T05:12:59.727528",
+  "signal": "SELL",
+  "confidence": 0.75,
+  "votes": 2,
+  "reason": "RSI=37.4 MACD bearish",
+  "organism_id": "organism_016",
+  "lot": 0.0182,
+  "sl_points": 180,
+  "tp_ratio": 2.5,
+  "timestamp": "2026-12-10T17:38:50.097919",
+  "symbol": "XAUUSD",
+  "session": "NewYork",
+  "generated_at": "2026-12-10T17:38:50.097961",
   "valid_seconds": 65
 }
