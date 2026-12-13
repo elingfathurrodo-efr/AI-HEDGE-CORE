@@ -1,15 +1,15 @@
 {
-  "signal": "BUY",
+  "signal": "SELL",
   "confidence": 0.7,
-  "votes": 2,
-  "reason": "MA5 cross up, ADX=23.5",
+  "votes": 1,
+  "reason": "MA5 cross down, ADX=27.3",
   "organism_id": "organism_016",
   "lot": 0.0182,
   "sl_points": 180,
   "tp_ratio": 2.5,
-  "timestamp": "2026-12-13T16:58:12.868793",
+  "timestamp": "2026-12-13T16:58:28.780117",
   "symbol": "XAUUSD",
   "session": "London",
-  "generated_at": "2026-12-13T16:58:12.868845",
+  "generated_at": "2026-12-13T16:58:28.780173",
   "valid_seconds": 65
 }
