@@ -1,9 +1,15 @@
 {
-  "signal": "NONE",
-  "confidence": 0,
+  "signal": "SELL",
+  "confidence": 0.8,
+  "votes": 4,
+  "reason": "Breakout support 3614.60",
   "organism_id": "organism_016",
+  "lot": 0.0182,
+  "sl_points": 180,
+  "tp_ratio": 2.5,
+  "timestamp": "2026-12-22T07:55:51.225148",
   "symbol": "XAUUSD",
   "session": "Asia",
-  "generated_at": "2026-12-22T01:41:00.500927",
+  "generated_at": "2026-12-22T07:55:51.225210",
   "valid_seconds": 65
 }
