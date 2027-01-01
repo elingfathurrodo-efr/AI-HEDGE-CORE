@@ -1,15 +1,15 @@
 {
-  "signal": "SELL",
+  "signal": "BUY",
   "confidence": 0.75,
-  "votes": 3,
-  "reason": "RSI=40.1 MACD bearish",
+  "votes": 2,
+  "reason": "RSI=71.2 MACD bullish",
   "organism_id": "organism_016",
   "lot": 0.0182,
   "sl_points": 180,
   "tp_ratio": 2.5,
-  "timestamp": "2027-01-01T18:11:08.465704",
+  "timestamp": "2027-01-01T23:30:38.825622",
   "symbol": "XAUUSD",
-  "session": "NewYork",
-  "generated_at": "2027-01-01T18:11:08.465761",
+  "session": "Closed",
+  "generated_at": "2027-01-01T23:30:38.825669",
   "valid_seconds": 65
 }
