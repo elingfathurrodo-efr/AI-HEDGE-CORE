@@ -1,15 +1,15 @@
 {
-  "signal": "BUY",
-  "confidence": 0.75,
-  "votes": 3,
-  "reason": "RSI=64.1 MACD bullish",
+  "signal": "SELL",
+  "confidence": 0.7,
+  "votes": 1,
+  "reason": "London session breakout down",
   "organism_id": "organism_016",
   "lot": 0.0182,
   "sl_points": 180,
   "tp_ratio": 2.5,
-  "timestamp": "2027-01-02T09:51:27.851412",
+  "timestamp": "2027-01-02T09:51:38.493453",
   "symbol": "XAUUSD",
   "session": "London",
-  "generated_at": "2027-01-02T09:51:27.851451",
+  "generated_at": "2027-01-02T09:51:38.493516",
   "valid_seconds": 65
 }
